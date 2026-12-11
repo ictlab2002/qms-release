@@ -1,10 +1,10 @@
 {
   "product": "QMachineStudio",
-  "version": "4.1.53",
-  "buildDate": "2026-12-11T16:06:17+09:00",
-  "downloadUrl": "https://github.com/ictlab2002/qms-release/releases/download/v4.1.53/QMachineStudio_v4.1.53_20261211_1606.zip",
-  "size": 188215926,
-  "sha256": "a67418ad30ddb003bd03797f02e96ae6744f6f0d2e997dc50763c50bb3082c2a",
-  "publishedAt": "2026-12-11T16:07:16+09:00",
-  "signature": "IN7VK4AZq8Ljuuv784OkN4//h1O2Kc0lyOhX1j6lTCzpSEZNkS48p/N02TUKupN38frIeeF7iiG2q+BU+YJ/MXdjtejAU0N56esoxTw5TEXnCpC+IPWfUgSKoZN/HGCIR06JEIBLoDTsnYj2APrIeiDq+R3NpOI21OjTL27yBNLHVBGQppB9lc4PNWbKbnmXmYpFdQ0kOpVdolXEptJxyVXJRP18U/AaVSKhfOjZPjdpT49LcuUyiYj5qzBS4JjYPxeLV0z55CN+EIKGJmtmuC7W5Kc3NGR24TF2VWqKsR7XVEpazo3ryzz3oSkgRPvDZZaJlCGVc1KEdySydbjj9A=="
+  "version": "4.1.54",
+  "buildDate": "2026-12-11T21:33:20+09:00",
+  "downloadUrl": "https://github.com/ictlab2002/qms-release/releases/download/v4.1.54/QMachineStudio_v4.1.54_20261211_2133.zip",
+  "size": 188218751,
+  "sha256": "b13f925717ea3f289b90fd2f72d41331bc9f8ee54a772c5999cb488a33c7f012",
+  "publishedAt": "2026-12-11T21:34:29+09:00",
+  "signature": "Vg9KDfrOQ/jWamRqdHTI/P0zXgOsWU9IgEO/J+EfKVFrtYS2oxmn6Oz6JqrqozXxXgdMP2AjAjS1T/dtt/5dG1r8O9mThlTsXvI+Y9VaNpM/0MbQGiPjSVV4L/+PMdRijarSgJe5FXoHj3aG7voNGdtshWx66mVZrVgaFHWG4d9vnoO89J+dzAmiUQS63hiV/ZmT1NLY89f/ttoukXMHY3OGzE8WSxwDLOmdw/NTy4cEcO8fDqITEYK18cV5mRLPg9R7XLV/aPDCacf6XyGS0OPLkAPDAyOsLWraeCiY8XCkHJj9mIdU4Cj692D+kSBV0o0VTStY/aIwCH7kJzziHQ=="
 }
