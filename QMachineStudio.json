@@ -1,11 +1,11 @@
 {
   "product": "QMachineStudio",
-  "version": "4.1.110",
-  "buildDate": "2026-12-23T17:17:57+09:00",
-  "downloadUrl": "https://github.com/ictlab2002/qms-release/releases/download/v4.1.110/QMachineStudio_v4.1.110_20261223_1717.zip",
-  "size": 214764912,
-  "sha256": "a438e95c727fc83ed1bed8706e5e532958e142a9d061b0bfebdd691ab3d79606",
-  "publishedAt": "2026-12-23T17:36:02+09:00",
+  "version": "4.1.111",
+  "buildDate": "2026-12-23T17:47:55+09:00",
+  "downloadUrl": "https://github.com/ictlab2002/qms-release/releases/download/v4.1.111/QMachineStudio_v4.1.111_20261223_1747.zip",
+  "size": 214778560,
+  "sha256": "08bd096bc06ec331652873c4c7f5f7718a83f110506962de3666c90051d93f8c",
+  "publishedAt": "2026-12-23T18:37:35+09:00",
   "releaseDate": "2026-12-23",
-  "signature": "DwNfAcf004Q0urCE8ygKMnBqNorVDGdN4JI8y/ltuNwbqxVkzim3P5vczJHtrG2rqC3WK8QefnjeY87xnBSSJgnW0wau4QqwrPM/31DAuhiaE+5kzZlE9skCO5OI5mRhV5GEGM3A/FnN1+x6OGFBwJK52ZCYLhfBOAPua+mnbdqeCazR1zWAwyw/UHtpYgMao4NrI2zsDd2ilRkXPSBhytjIWYQ/TV1D/vjlULEcySQn6BhOb1OmXpu4AravTRB8olUqA7Jp0ujnXlRNAa48EL0Jl4orgdBHe79ha8DNn1qjqu15kczVoEew4/4EQ0kP/zN8awT/6rFBBFgcb4YOew=="
+  "signature": "O+BEAqimgyBERssI5muCKWt764tWny+qNfBkwqioQrksq2klL3X/rJLhdX/6X1cB9bbrd3G8eTjrvKp3J38EjHXvdbOXQoEFzJzir44pJFtzEZBU2AeCJUgCV+G+MsWLwCQ4FjAaV+9dEt3hXVP5ILTSjEpdutzmK0b8qBmHFF6fRZWYp9n7suPUz8kQUn2c+eKBtphJlCU4ZeidcBe+5zsFrXfc68VNFbXnpMUV080MT5e85zFCN8ZRKuXciXn6ytTq14WWzKHkjbomtCeE+k15Dr153fEdyHpSraYGZg2znfU8CrmPQKbfUPw5CnBID/R+tO1mHN8hxp7Y8rKDGQ=="
 }
